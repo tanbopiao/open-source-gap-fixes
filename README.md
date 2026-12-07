@@ -42,3 +42,16 @@ node --test promptfoo-strict-eval/test_strict_eval.cjs
 - 全部提案均已在对应仓库对外发布（账号 tanbopiao），进入对等回馈观察期。
 - 镜像：本仓库与魔挂数据集 [zongyuanroot/open-source-gap-fixes](https://www.modelscope.cn/datasets/zongyuanroot/open-source-gap-fixes) 内容一致，互为镜像。
 - 缺口发现方法：源码逐行核验 + 社区议题家族归因，详见各条目提案正文。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
