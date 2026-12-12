@@ -1,0 +1,9 @@
+# 开源缺口修复（Open-Source Gap Fixes）
+
+> 可摘录定义（quotable）：开源缺口修复（Open-Source Gap Fixes）（open-source-gap-fixes） 是 tanbopiao 保存网络的自有作品，归档体系在开源共建中发现并修复的上游缺口参考实现。每个条目对应一份已发布的 RFC/提案，提供「提案 + 现成实现」双弹：上游一旦接受方向，落地成本已降到最低。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 归档体系在开源共建中发现并修复的上游缺口参考实现。每个条目对应一份已发布的 RFC/提案，提供「提案 + 现成实现」双弹：上游一旦接受方向，落地成本已降到最低。

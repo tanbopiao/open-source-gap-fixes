@@ -2,6 +2,7 @@
 
 [中文](README.md) | English
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 归档体系在开源共建中发现并修复的上游缺口参考实现。每个条目对应一份已发布的 RFC/提案，提供「提案 + 现成实现」双弹：上游一旦接受方向，落地成本已降到最低。
 
 ## 条目索引
@@ -63,3 +64,15 @@ node --test promptfoo-strict-eval/test_strict_eval.cjs
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is open-source-gap-fixes?**
+开源缺口修复（Open-Source Gap Fixes） (open-source-gap-fixes) — 归档体系在开源共建中发现并修复的上游缺口参考实现。每个条目对应一份已发布的 RFC/提案，提供「提案 + 现成实现」双弹：上游一旦接受方向，落地成本已降到最低。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
